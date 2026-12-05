@@ -1,0 +1,1 @@
+Q187-HubWorks by Darion Kellar: the Docker Hub pack generator and guard for the Q187 family: builds exactly-100-char short descriptions, the three family categories, and overviews held under Hub's 25,000-char limit by a hard guard, for any of the 52 engines from recorded data Deterministic. Receipt-checked. Docker-ready. Pytest-verified. Cap-aware.
